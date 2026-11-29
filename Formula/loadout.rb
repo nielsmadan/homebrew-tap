@@ -3,8 +3,8 @@ class Loadout < Formula
 
   desc "Share coding-agent configuration across projects and agents"
   homepage "https://loadoutai.dev"
-  url "https://github.com/nielsmadan/loadout/archive/refs/tags/v0.12.0.tar.gz"
-  sha256 "f5456d239b8da4c5413ff754b796fda394d1fbd7145b65dc4790c594f0c64166"
+  url "https://github.com/nielsmadan/loadout/archive/refs/tags/v0.13.0.tar.gz"
+  sha256 "acde83a1fdf5a883bcab8088923143565b6b7ed859c3021f4b9bbd67286a1694"
   license "MIT"
   head "https://github.com/nielsmadan/loadout.git", branch: "main"
 
