@@ -3,8 +3,8 @@ class Pratfall < Formula
 
   desc "One-shot coding agents for scripts and pipes"
   homepage "https://github.com/nielsmadan/pratfall"
-  url "https://github.com/nielsmadan/pratfall/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "3a93104d636e09b59ca6eb0ca5a3804ccdc5807d3950d0e9006601a7b624dfeb"
+  url "https://github.com/nielsmadan/pratfall/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "9656b1c7d4c7e4df6bedcf0cd010da178ab41c62237398bac100642c928a7b12"
   license "MIT"
   head "https://github.com/nielsmadan/pratfall.git", branch: "main"
 
