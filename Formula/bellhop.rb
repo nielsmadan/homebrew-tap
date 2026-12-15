@@ -3,8 +3,8 @@ class Bellhop < Formula
 
   desc "Deliver a message into a running coding-agent session"
   homepage "https://github.com/nielsmadan/bellhop"
-  url "https://github.com/nielsmadan/bellhop/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "3c2a9f133bccdbbbd85ea9a32054b3a53f20d36504da63d0206587af784a195a"
+  url "https://github.com/nielsmadan/bellhop/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "d3c6d13c880505d4cca95f93972d87c34d56e838c3b40a1f7937958ce0b0c27c"
   license "MIT"
   head "https://github.com/nielsmadan/bellhop.git", branch: "main"
 
