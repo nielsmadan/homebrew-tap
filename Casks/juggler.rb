@@ -1,6 +1,6 @@
 cask "juggler" do
-  version "1.15.0"
-  sha256 "bf7d98b6a52c60f7d4a5327d5df51a92f1973175b967678c327697a7df2969b4"
+  version "1.16.0"
+  sha256 "441c3180da107159e1895b6b7db0a6a160ca5ae253a1ab3dc7b3fab16514facb"
 
   url "https://github.com/nielsmadan/juggler/releases/download/v#{version}/Juggler.dmg"
   name "Juggler"
