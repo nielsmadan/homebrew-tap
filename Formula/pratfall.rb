@@ -3,8 +3,8 @@ class Pratfall < Formula
 
   desc "One-shot coding agents for scripts and pipes"
   homepage "https://github.com/nielsmadan/pratfall"
-  url "https://github.com/nielsmadan/pratfall/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "9656b1c7d4c7e4df6bedcf0cd010da178ab41c62237398bac100642c928a7b12"
+  url "https://github.com/nielsmadan/pratfall/archive/refs/tags/v1.5.0.tar.gz"
+  sha256 "1250be2e6addea601ae8bce585383515006bab1dc9f1854e380fab51364ac52b"
   license "MIT"
   head "https://github.com/nielsmadan/pratfall.git", branch: "main"
 
@@ -44,13 +44,14 @@ class Pratfall < Formula
     venv = virtualenv_create(libexec, "python3.13")
     venv.pip_install resources
     venv.pip_install_and_link buildpath, build_isolation: false
-    generate_completions_from_executable(bin/"prat", "completion", shells: [:bash, :zsh])
+    generate_completions_from_executable(bin/"prat", "completion", shells: [:bash, :zsh, :fish])
   end
 
   test do
     assert_match "One-shot coding agents for scripts and pipes", shell_output("#{bin}/prat --help")
     assert_match "codex", shell_output("#{bin}/prat agents")
     assert_match "#compdef prat", shell_output("#{bin}/prat completion zsh")
+    assert_match "complete -c prat", shell_output("#{bin}/prat completion fish")
     assert_match "codex", shell_output("#{bin}/prat __complete cod")
   end
 end
