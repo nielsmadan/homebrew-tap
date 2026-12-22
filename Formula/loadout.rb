@@ -3,8 +3,8 @@ class Loadout < Formula
 
   desc "Share coding-agent configuration across projects and agents"
   homepage "https://loadoutai.dev"
-  url "https://github.com/nielsmadan/loadout/archive/refs/tags/v0.14.0.tar.gz"
-  sha256 "1540568289587ad30627594257925965df5f8f99e1441e0d9b04e6460dbfad5e"
+  url "https://github.com/nielsmadan/loadout/archive/refs/tags/v0.15.0.tar.gz"
+  sha256 "5eda54afcd04f4e0e29fc8bae834b645c72ddcf34202766556c28e35eabd5033"
   license "MIT"
   head "https://github.com/nielsmadan/loadout.git", branch: "main"
 
@@ -12,13 +12,13 @@ class Loadout < Formula
   uses_from_macos "git"
 
   resource "shtab" do
-    url "https://files.pythonhosted.org/packages/ff/dd/e58588cf2d02266d504f4399979740b8b2b61fbd7719a89578afaa6558a3/shtab-1.13.0.tar.gz"
-    sha256 "0a5be9d7ab2b4549e9a38252abcd5ecf5ec6813ecd80c6b06fa851bff55a5085"
+    url "https://files.pythonhosted.org/packages/71/00/7c5fad5dd716e8538865d10a82b56f877efc9005ab31afdb7a9b5b6ed04f/shtab-1.14.2.tar.gz"
+    sha256 "6e08308e8506a01c94aae409315c3267db9a070c479c911f0f8b3c4eb4ffaa4d"
   end
 
   resource "tomlkit" do
-    url "https://files.pythonhosted.org/packages/08/72/fc01563df95c189a9f65850096bdc205bc2fe37da6c740cd64afaf18d07e/tomlkit-0.15.2.tar.gz"
-    sha256 "83e32755ba1d20d9340bd069ee97e9f6232ba2346b63ffcba425de01f7e327a6"
+    url "https://files.pythonhosted.org/packages/c9/85/4a7c68111c057a6498f5bc721ef93b388b420bb31d7020759f18a5f0c2ec/tomlkit-0.15.3.tar.gz"
+    sha256 "b3c3020ec1a4bd469d12e31fb4da938e7f6ba758cdbec3fd9047db63120eaf81"
   end
 
   def install
