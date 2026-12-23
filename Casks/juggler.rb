@@ -1,6 +1,6 @@
 cask "juggler" do
-  version "1.16.0"
-  sha256 "441c3180da107159e1895b6b7db0a6a160ca5ae253a1ab3dc7b3fab16514facb"
+  version "1.17.0"
+  sha256 "d2c93bb171f4904ec4ad4ae758e49a8145ba83ce503cfe035fa79b0079be827a"
 
   url "https://github.com/nielsmadan/juggler/releases/download/v#{version}/Juggler.dmg"
   name "Juggler"
@@ -25,6 +25,7 @@ cask "juggler" do
       trash:  [
         "~/Library/Application Support/Juggler",
         "~/Library/Caches/com.nielsmadan.Juggler",
+        "~/Library/Logs/Juggler",
         "~/Library/Preferences/com.nielsmadan.Juggler.plist",
       ]
 end
