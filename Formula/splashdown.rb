@@ -3,16 +3,16 @@ class Splashdown < Formula
 
   desc "Per-checkout resource provisioner: sims, ports, env templates for git worktrees"
   homepage "https://github.com/nielsmadan/splashdown"
-  url "https://github.com/nielsmadan/splashdown/archive/refs/tags/v0.18.1.tar.gz"
-  sha256 "b5cd5bcd38227774d1aa771d1e970f10d9a52bb510e8a8748278c70869607ddf"
+  url "https://github.com/nielsmadan/splashdown/archive/refs/tags/v0.19.0.tar.gz"
+  sha256 "c952f660c7eac5ef8c199ed5079db9b4aa6e405f1060fe4af2ec139b8efa6b42"
   license "MIT"
   head "https://github.com/nielsmadan/splashdown.git", branch: "main"
 
   depends_on "python@3.13"
 
   resource "argcomplete" do
-    url "https://files.pythonhosted.org/packages/19/0d/ca63f1b8b706c70590d0a4acc9c3c94ea8ed4dd9c83b4f7af195868abe76/argcomplete-3.8.0.tar.gz"
-    sha256 "0114d634013e11ac92cc329b3a7d886c3506e98ddc7bb23c99b1782aacc8b8bd"
+    url "https://files.pythonhosted.org/packages/5b/cb/cfe53c9a30fdd57bc0bf69b8b25cf3f7b136e871ea381282cf8a77c3da3d/argcomplete-3.9.1.tar.gz"
+    sha256 "d69812b827ca8e5fb8fdac2c2732660f23bc5aa79ff2311379ae4d0c547abbe0"
   end
 
   resource "tomlkit" do
@@ -21,8 +21,8 @@ class Splashdown < Formula
   end
 
   resource "pyflyrail" do
-    url "https://files.pythonhosted.org/packages/5f/2d/58ca9d2c665cdc8e623f71abdbe70e9a6f0490b9cbef344726c9f857540d/pyflyrail-0.4.0.tar.gz"
-    sha256 "94ed0dc3a837b0cf031a85d443df929f956ce187122536b32a08ef31e2ae993a"
+    url "https://files.pythonhosted.org/packages/77/e1/78b3b4a17ba5fff46c182c1f51bfa24e900954732268edb1168cd6f9f188/pyflyrail-0.6.0.tar.gz"
+    sha256 "013d531ea9266422e624b844de1d45140782818e03466051d051d031d1c6a780"
   end
 
   def install
