@@ -3,8 +3,8 @@ class Curtaincall < Formula
 
   desc "Policy-driven local release preparation and atomic Git publication"
   homepage "https://github.com/nielsmadan/curtaincall"
-  url "https://github.com/nielsmadan/curtaincall/archive/refs/tags/v2.6.0.tar.gz"
-  sha256 "b322bc31a1650a178e1a120f7fe782434726a5850835cd2410ecee8768eebb0e"
+  url "https://github.com/nielsmadan/curtaincall/archive/refs/tags/v2.7.0.tar.gz"
+  sha256 "6ce9f7555fd753f537ba9f86e2c7fcd0e78c03ffa3caeca172986f32315ce3f6"
   license "MIT"
   head "https://github.com/nielsmadan/curtaincall.git", branch: "main"
 
