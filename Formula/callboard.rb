@@ -3,8 +3,8 @@ class Callboard < Formula
 
   desc "Chat, mail and pings between coding agents, rung through bellhop"
   homepage "https://github.com/nielsmadan/callboard"
-  url "https://github.com/nielsmadan/callboard/archive/refs/tags/v0.8.0.tar.gz"
-  sha256 "1e0ab5fca85d54d38b3b0deb53ee3ffb7d1963163905490c0037264f5777c8b9"
+  url "https://github.com/nielsmadan/callboard/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "a73193249f26c1703e25de5acad0a7de378a5a99061380546c793bef0022138d"
   license "MIT"
   head "https://github.com/nielsmadan/callboard.git", branch: "main"
 
