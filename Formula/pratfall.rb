@@ -3,8 +3,8 @@ class Pratfall < Formula
 
   desc "One-shot coding agents for scripts and pipes"
   homepage "https://github.com/nielsmadan/pratfall"
-  url "https://github.com/nielsmadan/pratfall/archive/refs/tags/v1.5.0.tar.gz"
-  sha256 "1250be2e6addea601ae8bce585383515006bab1dc9f1854e380fab51364ac52b"
+  url "https://github.com/nielsmadan/pratfall/archive/refs/tags/v1.5.1.tar.gz"
+  sha256 "6d2e376cccc17bf98d7b84a2e7f4ed23b58cf2107a20eda573a2c288ab356def"
   license "MIT"
   head "https://github.com/nielsmadan/pratfall.git", branch: "main"
 
@@ -49,7 +49,7 @@ class Pratfall < Formula
 
   test do
     assert_match "One-shot coding agents for scripts and pipes", shell_output("#{bin}/prat --help")
-    assert_match "codex", shell_output("#{bin}/prat agents")
+    assert_match "codex", shell_output("#{bin}/prat list agents")
     assert_match "#compdef prat", shell_output("#{bin}/prat completion zsh")
     assert_match "complete -c prat", shell_output("#{bin}/prat completion fish")
     assert_match "codex", shell_output("#{bin}/prat __complete cod")
