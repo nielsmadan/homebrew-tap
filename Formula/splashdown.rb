@@ -3,8 +3,8 @@ class Splashdown < Formula
 
   desc "Per-checkout resource provisioner: sims, ports, env templates for git worktrees"
   homepage "https://github.com/nielsmadan/splashdown"
-  url "https://github.com/nielsmadan/splashdown/archive/refs/tags/v0.20.0.tar.gz"
-  sha256 "c6baa4d815195335955523723fd5086d9d7c9cd5008b63928ac288eb42640559"
+  url "https://github.com/nielsmadan/splashdown/archive/refs/tags/v0.20.1.tar.gz"
+  sha256 "f9a6e7e35ad3f8207eaa16be103c45a52c8fae8c58b20ca65fba7f4166c1c78a"
   license "MIT"
   head "https://github.com/nielsmadan/splashdown.git", branch: "main"
 
