@@ -3,16 +3,16 @@ class Splashdown < Formula
 
   desc "Per-checkout resource provisioner: sims, ports, env templates for git worktrees"
   homepage "https://github.com/nielsmadan/splashdown"
-  url "https://github.com/nielsmadan/splashdown/archive/refs/tags/v0.19.0.tar.gz"
-  sha256 "c952f660c7eac5ef8c199ed5079db9b4aa6e405f1060fe4af2ec139b8efa6b42"
+  url "https://github.com/nielsmadan/splashdown/archive/refs/tags/v0.20.0.tar.gz"
+  sha256 "c6baa4d815195335955523723fd5086d9d7c9cd5008b63928ac288eb42640559"
   license "MIT"
   head "https://github.com/nielsmadan/splashdown.git", branch: "main"
 
   depends_on "python@3.13"
 
   resource "argcomplete" do
-    url "https://files.pythonhosted.org/packages/5b/cb/cfe53c9a30fdd57bc0bf69b8b25cf3f7b136e871ea381282cf8a77c3da3d/argcomplete-3.9.1.tar.gz"
-    sha256 "d69812b827ca8e5fb8fdac2c2732660f23bc5aa79ff2311379ae4d0c547abbe0"
+    url "https://files.pythonhosted.org/packages/81/49/ed5eda857def796df933e7f09e44af15f585408f5baa80fe0415197ff751/argcomplete-3.9.3.tar.gz"
+    sha256 "4a5c5e3fa695b75c0d8691c9240d9720c076f22590009f34f3ee5695f8bef138"
   end
 
   resource "tomlkit" do
